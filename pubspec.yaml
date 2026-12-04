@@ -1,0 +1,54 @@
+name: super_free_pdf
+description: Flutter PDF reader, editor and signing app.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^2.0.0
+  syncfusion_flutter_pdfviewer: ^35.2.13
+  syncfusion_flutter_pdf: ^35.2.13
+  file_picker: ^13.4.1
+  path_provider: ^2.1.6
+  share_plus: ^13.3.1
+  signature: ^6.4.0
+  file_saver: ^0.7.0
+  open_file_handler: ^3.0.1
+  google_mobile_ads: ^9.2.0
+  firebase_core: ^5.2.0
+  cloud_firestore: ^7.2.0
+  shared_preferences: ^2.5.6
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.3
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon.png"
+  adaptive_icon_background: "#080326"
+  adaptive_icon_foreground: "assets/icon.png"
+  web:
+    generate: true
+    image_path: "assets/icon.png"
+    background_color: "#1779FE"
+    theme_color: "#1779FE"
+  windows:
+    generate: true
+    image_path: "assets/icon.png"
+    icon_size: 60
+  macos:
+    generate: true
+    image_path: "assets/icon.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
